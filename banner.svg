@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Romeo Jeff Fredson. Technology, data and digital transformation. Accra, Ghana.">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#2b4a41"/></pattern>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset=".45" stop-color="#10231e"/><stop offset="1" stop-color="#10231e" stop-opacity="0"/></linearGradient>
+    <clipPath id="r"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="#10231e"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#fade)"/>
+    <g fill="#f2b84b">
+      <rect x="860" y="190" width="34" height="50" rx="4" opacity=".45"/>
+      <rect x="910" y="160" width="34" height="80" rx="4" opacity=".6"/>
+      <rect x="960" y="172" width="34" height="68" rx="4" opacity=".7"/>
+      <rect x="1010" y="124" width="34" height="116" rx="4" opacity=".85"/>
+      <rect x="1060" y="82" width="34" height="158" rx="4"/>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="138" font-size="60" font-weight="700" fill="#ffffff">Romeo Jeff Fredson</text>
+    <text x="64" y="188" font-size="27" fill="#f2b84b">Technology, data and digital transformation</text>
+    <text x="64" y="230" font-size="21" fill="#b9cbc4">Accra, Ghana</text>
+  </g>
+</svg>
